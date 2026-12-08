@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://d2mc580ribeig"]
+
+[ext_resource type="Script" uid="uid://b1u25aot1udgt" path="res://scenes/menu_pausa.gd" id="1_lgkr1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dshj6"]
+bg_color = Color(0.08069662, 0.30472085, 0.25029105, 0.8)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lgkr1"]
+bg_color = Color(0.05490196, 0.30980393, 0.22352941, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=778375135]
+process_mode = 3
+script = ExtResource("1_lgkr1")
+
+[node name="Control" type="Control" parent="." unique_id=1679426624]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=2010050673]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.34509805)
+
+[node name="Renaudar" type="Button" parent="Control" unique_id=1450518219]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 341.0
+offset_right = 652.0
+offset_bottom = 385.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_dshj6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lgkr1")
+text = "REANUDAR"
+
+[node name="Label" type="Label" parent="Control" unique_id=1228825648]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 145.0
+offset_right = 732.0
+offset_bottom = 282.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8235294)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_font_sizes/font_size = 80
+text = "PAUSA"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="VolverInicio" type="Button" parent="Control" unique_id=254034330]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 406.0
+offset_right = 652.0
+offset_bottom = 451.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_dshj6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lgkr1")
+text = "Volver al menu
+"
+
+[connection signal="pressed" from="Control/Renaudar" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/VolverInicio" to="." method="_on_volver_inicio_pressed"]

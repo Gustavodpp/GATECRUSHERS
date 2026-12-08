@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c2nlf6nqhxrm4"]
+
+[ext_resource type="Script" uid="uid://dg0ucdy24dx4g" path="res://spawner.gd" id="1_yp5lu"]
+[ext_resource type="PackedScene" uid="uid://bhexskpbcq1ic" path="res://enemigoTierra.tscn" id="2_ttk4a"]
+
+[node name="Spawner" type="Node2D" unique_id=207255782]
+script = ExtResource("1_yp5lu")
+lista_de_enemigos = Array[PackedScene]([ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a"), ExtResource("2_ttk4a")])

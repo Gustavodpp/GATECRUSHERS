@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://c4q25mou3vemj"]
+
+[ext_resource type="Script" uid="uid://drkc8ougaxodf" path="res://menuMuerte.gd" id="1_y4xmk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8nwgf"]
+bg_color = Color(0.08069662, 0.30472085, 0.25029105, 0.8)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ofsrx"]
+bg_color = Color(0.05490196, 0.30980393, 0.22352941, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sq652"]
+bg_color = Color(0.08069662, 0.30472085, 0.25029105, 0.8)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q1a3m"]
+bg_color = Color(0.05490196, 0.30980393, 0.22352941, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=98925493]
+process_mode = 3
+script = ExtResource("1_y4xmk")
+
+[node name="Control" type="Control" parent="." unique_id=659725902]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1069648314]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.34509805)
+metadata/_edit_use_anchors_ = true
+
+[node name="VolverInicio" type="Button" parent="Control" unique_id=1469818057]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 406.0
+offset_right = 652.0
+offset_bottom = 451.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_8nwgf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ofsrx")
+text = "Volver al menu
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Reiniciar" type="Button" parent="Control" unique_id=1374301670]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 341.0
+offset_right = 652.0
+offset_bottom = 385.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_sq652")
+theme_override_styles/hover = SubResource("StyleBoxFlat_q1a3m")
+text = "Reiniciar"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control" unique_id=30511213]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.14
+anchor_top = -0.125
+anchor_right = 0.081597224
+anchor_bottom = 0.027777778
+offset_left = 472.28
+offset_top = 244.0
+offset_right = 732.0
+offset_bottom = 282.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8235294)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_font_sizes/font_size = 80
+text = "HAS MUERTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Control/VolverInicio" to="." method="_on_volver_inicio_pressed"]
+[connection signal="pressed" from="Control/Reiniciar" to="." method="_on_reiniciar_pressed"]

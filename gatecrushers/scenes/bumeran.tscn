@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cqles6ukigyqk"]
+
+[ext_resource type="Script" uid="uid://cd2skwyx3vyg6" path="res://bumeran.gd" id="1_vlc8s"]
+[ext_resource type="Texture2D" uid="uid://ct0i8af2we2xw" path="res://sprites/bumeran.png" id="2_bhhyx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6u4tv"]
+radius = 29.427877
+
+[node name="Node2D" type="Area2D" unique_id=847455261]
+script = ExtResource("1_vlc8s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1972599443]
+position = Vector2(-7.6293945e-06, -7.6293945e-06)
+scale = Vector2(0.22083333, 0.22083333)
+texture = ExtResource("2_bhhyx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1046264100]
+shape = SubResource("CircleShape2D_6u4tv")

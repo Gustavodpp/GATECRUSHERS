@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cbseb6e4yjevt"]
+
+[ext_resource type="Texture2D" uid="uid://dkitv8y6c0xsr" path="res://sprites/exp-Sheett.png" id="1_mv0fk"]
+
+[node name="Node2D" type="Node2D" unique_id=761800388]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1213865474]
+scale = Vector2(0.07333333, 0.07333333)
+texture = ExtResource("1_mv0fk")
+hframes = 4

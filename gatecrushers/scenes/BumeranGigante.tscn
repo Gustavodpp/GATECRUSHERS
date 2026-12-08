@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://f0q6g4e6u816"]
+
+[ext_resource type="Script" uid="uid://bvmljdm7pgktp" path="res://scenes/bumeran_gigante.gd" id="1_eakus"]
+[ext_resource type="Texture2D" uid="uid://ct0i8af2we2xw" path="res://sprites/bumeran.png" id="2_cn2e4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e2r5q"]
+radius = 148.19244
+
+[node name="Area2D" type="Area2D" unique_id=1423165486]
+script = ExtResource("1_eakus")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=200361223]
+texture = ExtResource("2_cn2e4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1724010135]
+shape = SubResource("CircleShape2D_e2r5q")

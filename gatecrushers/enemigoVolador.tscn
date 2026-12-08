@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://04po0w4bag8w"]
+
+[ext_resource type="Script" uid="uid://cjtiuxqontov6" path="res://enemigo_volador.gd" id="1_6l00a"]
+[ext_resource type="Texture2D" uid="uid://dlmg2a1muy2qe" path="res://sprites/moco-Sheet.png" id="1_n1lo2"]
+[ext_resource type="Texture2D" uid="uid://bmcg2uw8mmva5" path="res://sprites/sombra.png" id="3_o2hli"]
+
+[sub_resource type="Animation" id="Animation_n1lo2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_6l00a"]
+resource_name = "idle"
+length = 0.8333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.06666667, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o2hli"]
+_data = {
+&"RESET": SubResource("Animation_n1lo2"),
+&"idle": SubResource("Animation_6l00a")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6u4tv"]
+radius = 33.0
+height = 66.0
+
+[node name="Node2D" type="CharacterBody2D" unique_id=1822203331 groups=["Enemigos"]]
+script = ExtResource("1_6l00a")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1677952605]
+position = Vector2(0, 55)
+scale = Vector2(0.27500004, 0.27500004)
+texture = ExtResource("3_o2hli")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1758930071]
+position = Vector2(0, 9.536743e-07)
+scale = Vector2(0.31249994, 0.31249994)
+texture = ExtResource("1_n1lo2")
+hframes = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1755087826]
+libraries/ = SubResource("AnimationLibrary_o2hli")
+autoplay = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303051715]
+position = Vector2(0, 6)
+shape = SubResource("CapsuleShape2D_6u4tv")
+
+[node name="Vida" type="Label" parent="." unique_id=213961002]
+offset_left = -20.0
+offset_top = 44.0
+offset_right = 20.0
+offset_bottom = 67.0
